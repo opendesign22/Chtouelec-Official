@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for RTL/Arabic */
+.text-rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+/* Custom colors */
+.text-solar-blue {
+  color: #007bff; /* A bright, professional blue */
+}
+
+.bg-solar-blue {
+  background-color: #007bff;
+}
+
+.hover\:text-solar-blue:hover {
+  color: #007bff;
+}
+
+.text-solar-yellow {
+  color: #ffc107; /* A bright, energetic yellow */
+}
+
+.bg-solar-yellow {
+  background-color: #ffc107;
+}
+
+.hover\:text-solar-yellow:hover {
+  color: #ffc107;
+}
+
+/* Ensure the root element is full height for proper layout */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+}
